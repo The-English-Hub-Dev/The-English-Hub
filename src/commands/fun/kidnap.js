@@ -8,7 +8,6 @@ const gifs = [
     'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExem03Nmhpamttc2U2bWl4enNxNnczZjZuOXd3ZXpwd21uMDFhYzc3NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ViIh8qu8Y08swHV7dX/giphy.gif',
     'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aTQyYXZ5MjB5NGdvbTduYm5yZjdoM28zaTNlcGwxbTBuaTMxdHBwNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wAbvOebK8lVm4sz2Fy/giphy.gif',
     'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTBxa2NmNjJjYmNtNjVmNGV2a2JlcGswZ3VtZjlycTFvNTVleGhhYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PAbP0kXq6qDmCFWjHp/giphy.gif',
-    'https://giphy.com/media/v1.Y2lkPTc5MGI3NjExeTBxa2NmNjJjYmNtNjVmNGV2a2JlcGswZ3VtZjlycTFvNTVleGhhYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CvCrwWi55IiXpdwNa5/giphy.gif',
 ];
 
 class KidnapCommand extends Command {
